@@ -1,0 +1,10 @@
+# virtual environment
+.venv/
+venv/
+__pycache__/
+
+# environment variables
+.env
+
+# OS files
+.DS_Store
